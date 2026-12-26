@@ -5,7 +5,11 @@
   </picture>
 </p>
 
-<p align="center"><strong>Many shells. One ghost.</strong></p>
+<p align="center">
+  <strong>Many shells.</strong>
+  <img src="./assets/ghost-flame.svg" width="40" height="40" align="middle" alt="">
+  <strong>One ghost.</strong>
+</p>
 
 **Yureisha** (幽霊社, *ghost company*, Japanese for a shell company) is a native macOS app, in development and not
 yet released, that runs a small company of
