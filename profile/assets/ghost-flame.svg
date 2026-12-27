@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Yureisha ghost flame</title>
+  <defs>
+    <radialGradient id="core" gradientUnits="userSpaceOnUse" cx="32" cy="43" r="34">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#B69CFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#B69CFF" stop-opacity=".15"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #flame {
+        transform-origin: 32px 46px;
+        animation: sway 3.6s ease-in-out infinite;
+      }
+      @supports (d: path("M0 0L1 1")) {
+        #flame { animation-name: flicker; }
+      }
+      #halo { animation: breathe 1.8s ease-in-out infinite; }
+    }
+    @keyframes sway {
+      0%, 100% { transform: skewX(0deg); }
+      30% { transform: skewX(-5deg); }
+      70% { transform: skewX(3deg); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: .39; }
+      55% { opacity: .54; }
+    }
+    /* Keep the round head fixed as the tip curls in the breeze. */
+    @keyframes flicker {
+      0%, 100% { d: path("M18 46C18 26.4 29.2 15.2 19.4 4C26.4 18 46 30.6 46 46A14 14 0 0 1 18 46Z"); }
+      20% { d: path("M18 46C19 27 33 17 27 7C30 19 47 31 46 46A14 14 0 0 1 18 46Z"); }
+      32% { d: path("M18 46C18 26 31 14 23 3C28 17 46 30 46 46A14 14 0 0 1 18 46Z"); }
+      52% { d: path("M18 46C19 27 35 17 30 6C31 19 47 31 46 46A14 14 0 0 1 18 46Z"); }
+      76% { d: path("M18 46C17 28 27 19 16 9C24 21 45 32 46 46A14 14 0 0 1 18 46Z"); }
+      88% { d: path("M18 46C18 26 31 16 22 5C28 18 46 30 46 46A14 14 0 0 1 18 46Z"); }
+    }
+  </style>
+  <ellipse id="halo" cx="32" cy="37" rx="20" ry="22" fill="#B69CFF" opacity=".45" filter="url(#blur)"/>
+  <path id="flame" fill="url(#core)" d="M18 46C18 26.4 29.2 15.2 19.4 4C26.4 18 46 30.6 46 46A14 14 0 0 1 18 46Z"/>
+  <g fill="#0d0c11" opacity=".8">
+    <ellipse cx="26.7" cy="39.7" rx="1.6" ry="2"/>
+    <ellipse cx="37.3" cy="39.7" rx="1.6" ry="2"/>
+  </g>
+</svg>
